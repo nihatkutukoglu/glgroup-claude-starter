@@ -1,0 +1,3326 @@
+[
+  {
+    "id": "emme-supabi-marin",
+    "slug": {
+      "tr": "emme-supabi-marin",
+      "en": "marine-intake-valve",
+      "de": "schiff-einlassventil"
+    },
+    "title": {
+      "tr": "Emme supabı",
+      "en": "Intake valve",
+      "de": "Einlassventil"
+    },
+    "category": "marine",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/inlet-intake-valve-1558598845.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Emme supabı",
+          "en": "Intake valve",
+          "de": "Einlassventil"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "egzoz-supabi-marin",
+    "slug": {
+      "tr": "egzoz-supabi-marin",
+      "en": "marine-exhaust-valve",
+      "de": "schiff-auslassventil"
+    },
+    "title": {
+      "tr": "Egzoz supabı",
+      "en": "Exhaust valve",
+      "de": "Auslassventil"
+    },
+    "category": "marine",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/exhaust-valve-1558597246.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Egzoz supabı",
+          "en": "Exhaust valve",
+          "de": "Auslassventil"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "kilavuz-gayd-marin",
+    "slug": {
+      "tr": "kilavuz-gayd-marin",
+      "en": "marine-valve-guide",
+      "de": "schiff-ventilfuehrung"
+    },
+    "title": {
+      "tr": "Supap kılavuzu",
+      "en": "Valve guide",
+      "de": "Ventilführung"
+    },
+    "category": "marine",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/valve-guide-1558598882.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Supap kılavuzu",
+          "en": "Valve guide",
+          "de": "Ventilführung"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "emme-supap-yuvasi-marin",
+    "slug": {
+      "tr": "emme-supap-yuvasi-marin",
+      "en": "marine-intake-valve-seat",
+      "de": "schiff-einlassventilsitz"
+    },
+    "title": {
+      "tr": "Emme supabı yuvası",
+      "en": "Intake valve seat",
+      "de": "Einlassventilsitz"
+    },
+    "category": "marine",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/inlet-intake-valve-seat-1558598943.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Emme supabı yuvası",
+          "en": "Intake valve seat",
+          "de": "Einlassventilsitz"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "egzoz-supap-yuvasi-marin",
+    "slug": {
+      "tr": "egzoz-supap-yuvasi-marin",
+      "en": "marine-exhaust-valve-seat",
+      "de": "schiff-auslassventilsitz"
+    },
+    "title": {
+      "tr": "Egzoz supabı yuvası",
+      "en": "Exhaust valve seat",
+      "de": "Auslassventilsitz"
+    },
+    "category": "marine",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/exhaust-valve-seat-1558598925.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Egzoz supabı yuvası",
+          "en": "Exhaust valve seat",
+          "de": "Auslassventilsitz"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-gomlegi-marin",
+    "slug": {
+      "tr": "silindir-gomlegi-marin",
+      "en": "marine-cylinder-liner",
+      "de": "schiff-zylinderlaufbuchse"
+    },
+    "title": {
+      "tr": "Silindir gömleği",
+      "en": "Cylinder liner",
+      "de": "Zylinderlaufbuchse"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/cylinder-liner-1558364182.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir gömleği",
+          "en": "Cylinder liner",
+          "de": "Zylinderlaufbuchse"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-basligi-s-e-m-t-pielstick-marin",
+    "slug": {
+      "tr": "silindir-basligi-s-e-m-t-pielstick-marin",
+      "en": "marine-cylinder-head-s-e-m-t-pielstick",
+      "de": "schiff-zylinderkopf-s-e-m-t-pielstick"
+    },
+    "title": {
+      "tr": "Silindir başlığı · S.E.M.T. Pielstick",
+      "en": "Cylinder head · S.E.M.T. Pielstick",
+      "de": "Zylinderkopf · S.E.M.T. Pielstick"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [
+      "S.E.M.T. Pielstick"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/semt-pielstick-1558355134.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir başlığı · S.E.M.T. Pielstick",
+          "en": "Cylinder head · S.E.M.T. Pielstick",
+          "de": "Zylinderkopf · S.E.M.T. Pielstick"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-basligi-emd-marin",
+    "slug": {
+      "tr": "silindir-basligi-emd-marin",
+      "en": "marine-cylinder-head-emd",
+      "de": "schiff-zylinderkopf-emd"
+    },
+    "title": {
+      "tr": "Silindir başlığı · EMD",
+      "en": "Cylinder head · EMD",
+      "de": "Zylinderkopf · EMD"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [
+      "EMD"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/emd-1558355685.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir başlığı · EMD",
+          "en": "Cylinder head · EMD",
+          "de": "Zylinderkopf · EMD"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-basligi-wartsila-marin",
+    "slug": {
+      "tr": "silindir-basligi-wartsila-marin",
+      "en": "marine-cylinder-head-waertsilae",
+      "de": "schiff-zylinderkopf-waertsilae"
+    },
+    "title": {
+      "tr": "Silindir başlığı · Wärtsilä",
+      "en": "Cylinder head · Wärtsilä",
+      "de": "Zylinderkopf · Wärtsilä"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [
+      "Wärtsilä"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/wartsila-1558360103.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir başlığı · Wärtsilä",
+          "en": "Cylinder head · Wärtsilä",
+          "de": "Zylinderkopf · Wärtsilä"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-basligi-baudouin-marin",
+    "slug": {
+      "tr": "silindir-basligi-baudouin-marin",
+      "en": "marine-cylinder-head-baudouin",
+      "de": "schiff-zylinderkopf-baudouin"
+    },
+    "title": {
+      "tr": "Silindir başlığı · Baudouin",
+      "en": "Cylinder head · Baudouin",
+      "de": "Zylinderkopf · Baudouin"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [
+      "Baudouin"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/baudoin-1558356375.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir başlığı · Baudouin",
+          "en": "Cylinder head · Baudouin",
+          "de": "Zylinderkopf · Baudouin"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-basligi",
+    "slug": {
+      "tr": "silindir-basligi",
+      "en": "marine-cylinder-head",
+      "de": "schiff-zylinderkopf"
+    },
+    "title": {
+      "tr": "Silindir başlığı · Stork",
+      "en": "Cylinder head · Stork",
+      "de": "Zylinderkopf · Stork"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [
+      "Stork"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/stork-1558356815.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir başlığı · Stork",
+          "en": "Cylinder head · Stork",
+          "de": "Zylinderkopf · Stork"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-basligi-sulzer-marin",
+    "slug": {
+      "tr": "silindir-basligi-sulzer-marin",
+      "en": "marine-cylinder-head-sulzer",
+      "de": "schiff-zylinderkopf-sulzer"
+    },
+    "title": {
+      "tr": "Silindir başlığı · Sulzer",
+      "en": "Cylinder head · Sulzer",
+      "de": "Zylinderkopf · Sulzer"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [
+      "Sulzer"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/sulzer-1558359084.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir başlığı · Sulzer",
+          "en": "Cylinder head · Sulzer",
+          "de": "Zylinderkopf · Sulzer"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "piston-marin",
+    "slug": {
+      "tr": "piston-marin",
+      "en": "marine-piston",
+      "de": "schiff-kolben"
+    },
+    "title": {
+      "tr": "Piston",
+      "en": "Piston",
+      "de": "Kolben"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/piston-1584703927.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Piston",
+          "en": "Piston",
+          "de": "Kolben"
+        }
+      },
+      {
+        "src": "/media/catalog/piston-1-1584703936.webp",
+        "width": 400,
+        "height": 400,
+        "alt": {
+          "tr": "Piston",
+          "en": "Piston",
+          "de": "Kolben"
+        }
+      },
+      {
+        "src": "/media/catalog/piston-2-1584703938.webp",
+        "width": 400,
+        "height": 400,
+        "alt": {
+          "tr": "Piston",
+          "en": "Piston",
+          "de": "Kolben"
+        }
+      },
+      {
+        "src": "/media/catalog/piston-3-1584703939.webp",
+        "width": 400,
+        "height": 400,
+        "alt": {
+          "tr": "Piston",
+          "en": "Piston",
+          "de": "Kolben"
+        }
+      },
+      {
+        "src": "/media/catalog/piston-4-1584703940.webp",
+        "width": 400,
+        "height": 400,
+        "alt": {
+          "tr": "Piston",
+          "en": "Piston",
+          "de": "Kolben"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": true
+  },
+  {
+    "id": "piston-mahle-marin",
+    "slug": {
+      "tr": "piston-mahle-marin",
+      "en": "marine-mahle-piston",
+      "de": "schiff-mahle-kolben"
+    },
+    "title": {
+      "tr": "Piston · Mahle",
+      "en": "Piston · Mahle",
+      "de": "Kolben · Mahle"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [
+      "Mahle"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/piston-mahle-1567521082.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Piston · Mahle",
+          "en": "Piston · Mahle",
+          "de": "Kolben · Mahle"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "segman-marin",
+    "slug": {
+      "tr": "segman-marin",
+      "en": "marine-piston-ring",
+      "de": "schiff-kolbenring"
+    },
+    "title": {
+      "tr": "Piston segmanı",
+      "en": "Piston ring",
+      "de": "Kolbenring"
+    },
+    "category": "marine",
+    "family": "engine",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/piston-ring-1558368052.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Piston segmanı",
+          "en": "Piston ring",
+          "de": "Kolbenring"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "yag-filtresi-marin",
+    "slug": {
+      "tr": "yag-filtresi-marin",
+      "en": "marine-oil-filter",
+      "de": "schiff-oelfilter"
+    },
+    "title": {
+      "tr": "Yağ filtresi",
+      "en": "Oil filter",
+      "de": "Ölfilter"
+    },
+    "category": "marine",
+    "family": "filtration",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/oil-filter-1558442597.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Yağ filtresi",
+          "en": "Oil filter",
+          "de": "Ölfilter"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "yakit-filtresi-marin",
+    "slug": {
+      "tr": "yakit-filtresi-marin",
+      "en": "marine-fuel-filter",
+      "de": "schiff-kraftstofffilter"
+    },
+    "title": {
+      "tr": "Yakıt filtresi",
+      "en": "Fuel filter",
+      "de": "Kraftstofffilter"
+    },
+    "category": "marine",
+    "family": "filtration",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/fuel-filter-1558442398.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Yakıt filtresi",
+          "en": "Fuel filter",
+          "de": "Kraftstofffilter"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "hava-filtresi-marin",
+    "slug": {
+      "tr": "hava-filtresi-marin",
+      "en": "marine-air-filter",
+      "de": "schiff-luftfilter"
+    },
+    "title": {
+      "tr": "Hava filtresi",
+      "en": "Air filter",
+      "de": "Luftfilter"
+    },
+    "category": "marine",
+    "family": "filtration",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/air-filter-1558443315.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Hava filtresi",
+          "en": "Air filter",
+          "de": "Luftfilter"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "conta-marin",
+    "slug": {
+      "tr": "conta-marin",
+      "en": "marine-gasket",
+      "de": "schiff-dichtung"
+    },
+    "title": {
+      "tr": "Conta",
+      "en": "Gasket",
+      "de": "Dichtung"
+    },
+    "category": "marine",
+    "family": "sealing",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/gasket-1558537849.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Conta",
+          "en": "Gasket",
+          "de": "Dichtung"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "motor-yagi-marin",
+    "slug": {
+      "tr": "motor-yagi-marin",
+      "en": "marine-engine-oil",
+      "de": "schiff-motoroel"
+    },
+    "title": {
+      "tr": "Motor yağı",
+      "en": "Engine oil",
+      "de": "Motoröl"
+    },
+    "category": "marine",
+    "family": "other",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/engine-oil-1558438557.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Motor yağı",
+          "en": "Engine oil",
+          "de": "Motoröl"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "tutya-marin",
+    "slug": {
+      "tr": "tutya-marin",
+      "en": "marine-zinc-anode",
+      "de": "schiff-zinkanode"
+    },
+    "title": {
+      "tr": "Tutya (anot)",
+      "en": "Anode",
+      "de": "Anode"
+    },
+    "category": "marine",
+    "family": "other",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/anode-1558366827.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Tutya (anot)",
+          "en": "Anode",
+          "de": "Anode"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "bakir-anot-marin",
+    "slug": {
+      "tr": "bakir-anot-marin",
+      "en": "marine-copper-anode",
+      "de": "schiff-kupferanode"
+    },
+    "title": {
+      "tr": "Bakır anot",
+      "en": "Copper anode",
+      "de": "Kupferanode"
+    },
+    "category": "marine",
+    "family": "other",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/copper-anode-1558366312.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Bakır anot",
+          "en": "Copper anode",
+          "de": "Kupferanode"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "yay-marin",
+    "slug": {
+      "tr": "yay-marin",
+      "en": "marine-spring",
+      "de": "schiff-feder"
+    },
+    "title": {
+      "tr": "Yay",
+      "en": "Spring",
+      "de": "Feder"
+    },
+    "category": "marine",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/spring-1558365011.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Yay",
+          "en": "Spring",
+          "de": "Feder"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "emme-supabi-lokomotif",
+    "slug": {
+      "tr": "emme-supabi-lokomotif",
+      "en": "rail-intake-valve",
+      "de": "lok-einlassventil"
+    },
+    "title": {
+      "tr": "Emme supabı",
+      "en": "Intake valve",
+      "de": "Einlassventil"
+    },
+    "category": "rail",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/inlet-intake-valve-1558598845.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Emme supabı",
+          "en": "Intake valve",
+          "de": "Einlassventil"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "egzoz-supabi-lokomotif",
+    "slug": {
+      "tr": "egzoz-supabi-lokomotif",
+      "en": "rail-exhaust-valve",
+      "de": "lok-auslassventil"
+    },
+    "title": {
+      "tr": "Egzoz supabı",
+      "en": "Exhaust valve",
+      "de": "Auslassventil"
+    },
+    "category": "rail",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/exhaust-valve-1558597246.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Egzoz supabı",
+          "en": "Exhaust valve",
+          "de": "Auslassventil"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "kilavuz-gayd-lokomotif",
+    "slug": {
+      "tr": "kilavuz-gayd-lokomotif",
+      "en": "rail-valve-guide",
+      "de": "lok-ventilfuehrung"
+    },
+    "title": {
+      "tr": "Supap kılavuzu",
+      "en": "Valve guide",
+      "de": "Ventilführung"
+    },
+    "category": "rail",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/valve-guide-1558598882.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Supap kılavuzu",
+          "en": "Valve guide",
+          "de": "Ventilführung"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "emme-supap-yuvasi-lokomotif",
+    "slug": {
+      "tr": "emme-supap-yuvasi-lokomotif",
+      "en": "rail-intake-valve-seat",
+      "de": "lok-einlassventilsitz"
+    },
+    "title": {
+      "tr": "Emme supabı yuvası",
+      "en": "Intake valve seat",
+      "de": "Einlassventilsitz"
+    },
+    "category": "rail",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/inlet-intake-valve-seat-1558598943.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Emme supabı yuvası",
+          "en": "Intake valve seat",
+          "de": "Einlassventilsitz"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "egzoz-supap-yuvasi-lokomotif",
+    "slug": {
+      "tr": "egzoz-supap-yuvasi-lokomotif",
+      "en": "rail-exhaust-valve-seat",
+      "de": "lok-auslassventilsitz"
+    },
+    "title": {
+      "tr": "Egzoz supabı yuvası",
+      "en": "Exhaust valve seat",
+      "de": "Auslassventilsitz"
+    },
+    "category": "rail",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/exhaust-valve-seat-1558598925.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Egzoz supabı yuvası",
+          "en": "Exhaust valve seat",
+          "de": "Auslassventilsitz"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-gomlegi-mtu-lokomotif",
+    "slug": {
+      "tr": "silindir-gomlegi-mtu-lokomotif",
+      "en": "rail-cylinder-liner-mtu",
+      "de": "lok-zylinderlaufbuchse-mtu"
+    },
+    "title": {
+      "tr": "Silindir gömleği · MTU",
+      "en": "Cylinder liner · MTU",
+      "de": "Zylinderlaufbuchse · MTU"
+    },
+    "category": "rail",
+    "family": "engine",
+    "brands": [
+      "MTU"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/cylinder-liner-glx-mtu-1567435812.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir gömleği · MTU",
+          "en": "Cylinder liner · MTU",
+          "de": "Zylinderlaufbuchse · MTU"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": true
+  },
+  {
+    "id": "silindir-gomlegi-emd-lokomotif",
+    "slug": {
+      "tr": "silindir-gomlegi-emd-lokomotif",
+      "en": "rail-cylinder-liner-emd",
+      "de": "lok-zylinderlaufbuchse-emd"
+    },
+    "title": {
+      "tr": "Silindir gömleği · EMD",
+      "en": "Cylinder liner · EMD",
+      "de": "Zylinderlaufbuchse · EMD"
+    },
+    "category": "rail",
+    "family": "engine",
+    "brands": [
+      "EMD"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/cylinder-liner-emd-1558533837.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir gömleği · EMD",
+          "en": "Cylinder liner · EMD",
+          "de": "Zylinderlaufbuchse · EMD"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-basligi-s-e-m-t-pielstick-lokomotif",
+    "slug": {
+      "tr": "silindir-basligi-s-e-m-t-pielstick-lokomotif",
+      "en": "rail-cylinder-head-s-e-m-t-pielstick",
+      "de": "lok-zylinderkopf-s-e-m-t-pielstick"
+    },
+    "title": {
+      "tr": "Silindir başlığı · S.E.M.T. Pielstick",
+      "en": "Cylinder head · S.E.M.T. Pielstick",
+      "de": "Zylinderkopf · S.E.M.T. Pielstick"
+    },
+    "category": "rail",
+    "family": "engine",
+    "brands": [
+      "S.E.M.T. Pielstick"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/semt-pielstick-1558355134.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir başlığı · S.E.M.T. Pielstick",
+          "en": "Cylinder head · S.E.M.T. Pielstick",
+          "de": "Zylinderkopf · S.E.M.T. Pielstick"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-basligi-emd-lokomotif",
+    "slug": {
+      "tr": "silindir-basligi-emd-lokomotif",
+      "en": "rail-cylinder-head-emd",
+      "de": "lok-zylinderkopf-emd"
+    },
+    "title": {
+      "tr": "Silindir başlığı · EMD",
+      "en": "Cylinder head · EMD",
+      "de": "Zylinderkopf · EMD"
+    },
+    "category": "rail",
+    "family": "engine",
+    "brands": [
+      "EMD"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/emd-1558355685.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir başlığı · EMD",
+          "en": "Cylinder head · EMD",
+          "de": "Zylinderkopf · EMD"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "piston-lokomotif",
+    "slug": {
+      "tr": "piston-lokomotif",
+      "en": "rail-piston",
+      "de": "lok-kolben"
+    },
+    "title": {
+      "tr": "Piston",
+      "en": "Piston",
+      "de": "Kolben"
+    },
+    "category": "rail",
+    "family": "engine",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/piston-1584703927.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Piston",
+          "en": "Piston",
+          "de": "Kolben"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "segman-lokomotif",
+    "slug": {
+      "tr": "segman-lokomotif",
+      "en": "rail-piston-ring",
+      "de": "lok-kolbenring"
+    },
+    "title": {
+      "tr": "Piston segmanı",
+      "en": "Piston ring",
+      "de": "Kolbenring"
+    },
+    "category": "rail",
+    "family": "engine",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/piston-ring-1558368052.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Piston segmanı",
+          "en": "Piston ring",
+          "de": "Kolbenring"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "conta-lokomotif",
+    "slug": {
+      "tr": "conta-lokomotif",
+      "en": "rail-gasket",
+      "de": "lok-dichtung"
+    },
+    "title": {
+      "tr": "Conta",
+      "en": "Gasket",
+      "de": "Dichtung"
+    },
+    "category": "rail",
+    "family": "sealing",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/gasket-1558537849.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Conta",
+          "en": "Gasket",
+          "de": "Dichtung"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "amortisor-lokomotif",
+    "slug": {
+      "tr": "amortisor-lokomotif",
+      "en": "rail-shock-absorber",
+      "de": "lok-stossdaempfer"
+    },
+    "title": {
+      "tr": "Amortisör",
+      "en": "Shock absorber",
+      "de": "Stoßdämpfer"
+    },
+    "category": "rail",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/shock-absorber-dampers-1558539669.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Amortisör",
+          "en": "Shock absorber",
+          "de": "Stoßdämpfer"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "yay-lokomotif",
+    "slug": {
+      "tr": "yay-lokomotif",
+      "en": "rail-spring",
+      "de": "lok-feder"
+    },
+    "title": {
+      "tr": "Yay",
+      "en": "Spring",
+      "de": "Feder"
+    },
+    "category": "rail",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/spring-1558365011.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Yay",
+          "en": "Spring",
+          "de": "Feder"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "darpol-kollektor-lokomotif",
+    "slug": {
+      "tr": "darpol-kollektor-lokomotif",
+      "en": "rail-darpol-collector",
+      "de": "lok-darpol-kollektor"
+    },
+    "title": {
+      "tr": "Darpol kolektör",
+      "en": "Darpol collector",
+      "de": "Darpol-Kollektor"
+    },
+    "category": "rail",
+    "family": "electrical",
+    "brands": [
+      "Darpol"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/darpol-collector-1558613991.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Darpol kolektör",
+          "en": "Darpol collector",
+          "de": "Darpol-Kollektor"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "vernet-yag-termostati-lokomotif",
+    "slug": {
+      "tr": "vernet-yag-termostati-lokomotif",
+      "en": "rail-vernet-oil-thermostat",
+      "de": "lok-vernet-oelthermostat"
+    },
+    "title": {
+      "tr": "Vernet yağ termostatı",
+      "en": "Vernet oil thermostat",
+      "de": "Vernet-Ölthermostat"
+    },
+    "category": "rail",
+    "family": "temperature",
+    "brands": [
+      "Vernet"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/vernet-oil-thermostat-2-1558611832.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Vernet yağ termostatı",
+          "en": "Vernet oil thermostat",
+          "de": "Vernet-Ölthermostat"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "amot-su-termostati-lokomotif",
+    "slug": {
+      "tr": "amot-su-termostati-lokomotif",
+      "en": "rail-amot-water-thermostat",
+      "de": "lok-amot-wasserthermostat"
+    },
+    "title": {
+      "tr": "AMOT su termostatı",
+      "en": "AMOT water thermostat",
+      "de": "AMOT-Wasserthermostat"
+    },
+    "category": "rail",
+    "family": "temperature",
+    "brands": [
+      "AMOT"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/amot-water-thermostat-1558611768.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "AMOT su termostatı",
+          "en": "AMOT water thermostat",
+          "de": "AMOT-Wasserthermostat"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "bosch-enjektor-memesi-lokomotif",
+    "slug": {
+      "tr": "bosch-enjektor-memesi-lokomotif",
+      "en": "rail-bosch-injector-nozzle",
+      "de": "lok-bosch-einspritzduese"
+    },
+    "title": {
+      "tr": "Bosch enjektör memesi",
+      "en": "Bosch injector nozzle",
+      "de": "Bosch-Einspritzdüse"
+    },
+    "category": "rail",
+    "family": "fuel",
+    "brands": [
+      "Bosch"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/bosch-nozzle-1558616568.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Bosch enjektör memesi",
+          "en": "Bosch injector nozzle",
+          "de": "Bosch-Einspritzdüse"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "behr-termostat-lokomotif",
+    "slug": {
+      "tr": "behr-termostat-lokomotif",
+      "en": "rail-behr-thermostat",
+      "de": "lok-behr-thermostat"
+    },
+    "title": {
+      "tr": "Behr termostat",
+      "en": "Behr thermostat",
+      "de": "Behr-Thermostat"
+    },
+    "category": "rail",
+    "family": "temperature",
+    "brands": [
+      "Behr"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/behr-thermostat-1558613989.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Behr termostat",
+          "en": "Behr thermostat",
+          "de": "Behr-Thermostat"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "supap-ayar-civatasi-lokomotif",
+    "slug": {
+      "tr": "supap-ayar-civatasi-lokomotif",
+      "en": "rail-valve-adjusting-screw",
+      "de": "lok-ventileinstellschraube"
+    },
+    "title": {
+      "tr": "Supap ayar cıvatası",
+      "en": "Valve adjusting screw",
+      "de": "Ventileinstellschraube"
+    },
+    "category": "rail",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/valve-adjustment-bolt-1558599807.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Supap ayar cıvatası",
+          "en": "Valve adjusting screw",
+          "de": "Ventileinstellschraube"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "supap-butonu-lokomotif",
+    "slug": {
+      "tr": "supap-butonu-lokomotif",
+      "en": "rail-valve-button",
+      "de": "lok-ventilteller-ventilkappe"
+    },
+    "title": {
+      "tr": "Supap butonu",
+      "en": "Injector button",
+      "de": "Injektor-Druckstück"
+    },
+    "category": "rail",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/button-injector-1558541093.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Supap butonu",
+          "en": "Injector button",
+          "de": "Injektor-Druckstück"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "bosluk-ayarlayici-lokomotif",
+    "slug": {
+      "tr": "bosluk-ayarlayici-lokomotif",
+      "en": "rail-clearance-adjuster",
+      "de": "lok-spielausgleicher"
+    },
+    "title": {
+      "tr": "Boşluk ayarlayıcı",
+      "en": "Clearance adjuster",
+      "de": "Spielausgleicher"
+    },
+    "category": "rail",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/adjuster-assembly-lash-1558541025.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Boşluk ayarlayıcı",
+          "en": "Clearance adjuster",
+          "de": "Spielausgleicher"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "delphi-stop-ventili-24v-lokomotif",
+    "slug": {
+      "tr": "delphi-stop-ventili-24v-lokomotif",
+      "en": "rail-delphi-24-v-shut-off-valve",
+      "de": "lok-delphi-absperrventil-24-v"
+    },
+    "title": {
+      "tr": "Delphi 24 V stop ventili",
+      "en": "Delphi 24 V shut-off valve",
+      "de": "Delphi-Absperrventil 24 V"
+    },
+    "category": "rail",
+    "family": "fuel",
+    "brands": [
+      "Delphi"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/delphi-stop-solenoid-24v-1558613993.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Delphi 24 V stop ventili",
+          "en": "Delphi 24 V shut-off valve",
+          "de": "Delphi-Absperrventil 24 V"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "ge-basinc-sensoru-lokomotif",
+    "slug": {
+      "tr": "ge-basinc-sensoru-lokomotif",
+      "en": "rail-ge-pressure-sensor",
+      "de": "lok-ge-drucksensor"
+    },
+    "title": {
+      "tr": "GE basınç sensörü",
+      "en": "GE pressure sensor",
+      "de": "GE-Drucksensor"
+    },
+    "category": "rail",
+    "family": "electrical",
+    "brands": [
+      "GE"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/ge-pressure-sensor-1558616571.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "GE basınç sensörü",
+          "en": "GE pressure sensor",
+          "de": "GE-Drucksensor"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "enjektor-yakit-borusu-lokomotif",
+    "slug": {
+      "tr": "enjektor-yakit-borusu-lokomotif",
+      "en": "rail-injector-fuel-pipe",
+      "de": "lok-einspritzleitung"
+    },
+    "title": {
+      "tr": "Enjektör yakıt borusu",
+      "en": "Injector fuel pipe",
+      "de": "Einspritzleitung"
+    },
+    "category": "rail",
+    "family": "fuel",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/fuel-line-manifold-to-injector-1558609887.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Enjektör yakıt borusu",
+          "en": "Injector fuel pipe",
+          "de": "Einspritzleitung"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "akim-sinirlama-sigortasi-lokomotif",
+    "slug": {
+      "tr": "akim-sinirlama-sigortasi-lokomotif",
+      "en": "rail-current-limiting-fuse",
+      "de": "lok-strombegrenzende-sicherung"
+    },
+    "title": {
+      "tr": "Akım sınırlama sigortası",
+      "en": "Current-limiting fuse",
+      "de": "Strombegrenzende Sicherung"
+    },
+    "category": "rail",
+    "family": "electrical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/diode-fuse-assembly-1558599670.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Akım sınırlama sigortası",
+          "en": "Current-limiting fuse",
+          "de": "Strombegrenzende Sicherung"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "cer-komuru-lokomotif",
+    "slug": {
+      "tr": "cer-komuru-lokomotif",
+      "en": "rail-traction-motor-carbon-brush",
+      "de": "lok-kohlebuerste-fuer-fahrmotoren"
+    },
+    "title": {
+      "tr": "Cer kömürü",
+      "en": "Traction motor carbon brush",
+      "de": "Kohlebürste für Fahrmotoren"
+    },
+    "category": "rail",
+    "family": "electrical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/carbon-brush-1558540432.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Cer kömürü",
+          "en": "Traction motor carbon brush",
+          "de": "Kohlebürste für Fahrmotoren"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "vibrasyon-takozu-lokomotif",
+    "slug": {
+      "tr": "vibrasyon-takozu-lokomotif",
+      "en": "rail-anti-vibration-mount",
+      "de": "lok-schwingungsisolator"
+    },
+    "title": {
+      "tr": "Titreşim takozu",
+      "en": "Anti-vibration mount",
+      "de": "Schwingungsisolator"
+    },
+    "category": "rail",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/vibration-wedge-1558610568.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Titreşim takozu",
+          "en": "Anti-vibration mount",
+          "de": "Schwingungsisolator"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "selenoid-lokomotif",
+    "slug": {
+      "tr": "selenoid-lokomotif",
+      "en": "rail-solenoid",
+      "de": "lok-magnetspule"
+    },
+    "title": {
+      "tr": "Solenoid",
+      "en": "Solenoid",
+      "de": "Magnetspule"
+    },
+    "category": "rail",
+    "family": "electrical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/selenoid-1558616577.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Solenoid",
+          "en": "Solenoid",
+          "de": "Magnetspule"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "perkins-yakit-enjeksiyon-pompasi",
+    "slug": {
+      "tr": "perkins-yakit-enjeksiyon-pompasi",
+      "en": "rail-perkins-fuel-injection-pump",
+      "de": "lok-perkins-kraftstoffeinspritzpumpe"
+    },
+    "title": {
+      "tr": "Perkins yakıt enjeksiyon pompası",
+      "en": "Perkins fuel injection pump",
+      "de": "Perkins-Kraftstoffeinspritzpumpe"
+    },
+    "category": "rail",
+    "family": "fuel",
+    "brands": [
+      "Perkins"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/perkins-fuel-injection-pump-1558611843.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Perkins yakıt enjeksiyon pompası",
+          "en": "Perkins fuel injection pump",
+          "de": "Perkins-Kraftstoffeinspritzpumpe"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "donaldson-yaglama-yagi-fi-ltresi-kartus-lokomotif",
+    "slug": {
+      "tr": "donaldson-yaglama-yagi-fi-ltresi-kartus-lokomotif",
+      "en": "rail-donaldson-lubricating-oil-filter-cartridge",
+      "de": "lok-donaldson-schmieroelfilterpatrone"
+    },
+    "title": {
+      "tr": "Donaldson kartuş tip yağ filtresi",
+      "en": "Donaldson lubricating oil filter cartridge",
+      "de": "Donaldson-Schmierölfilterpatrone"
+    },
+    "category": "rail",
+    "family": "filtration",
+    "brands": [
+      "Donaldson"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/donaldson-lube-filter-cartridge-1558619146.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Donaldson kartuş tip yağ filtresi",
+          "en": "Donaldson lubricating oil filter cartridge",
+          "de": "Donaldson-Schmierölfilterpatrone"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "amot-kontrol-lokomotif",
+    "slug": {
+      "tr": "amot-kontrol-lokomotif",
+      "en": "rail-amot-control-component",
+      "de": "lok-amot-steuerungskomponente"
+    },
+    "title": {
+      "tr": "AMOT kontrol elemanı",
+      "en": "AMOT control component",
+      "de": "AMOT-Steuerungskomponente"
+    },
+    "category": "rail",
+    "family": "other",
+    "brands": [
+      "AMOT"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/amot-controls-1584973387.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "AMOT kontrol elemanı",
+          "en": "AMOT control component",
+          "de": "AMOT-Steuerungskomponente"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "ocram-dogrultucu-armatur-lokomotif",
+    "slug": {
+      "tr": "ocram-dogrultucu-armatur-lokomotif",
+      "en": "rail-ocram-rectifier-assembly",
+      "de": "lok-ocram-gleichrichterbaugruppe"
+    },
+    "title": {
+      "tr": "Ocram doğrultucu armatür",
+      "en": "Ocram rectifier assembly",
+      "de": "Ocram-Gleichrichterbaugruppe"
+    },
+    "category": "rail",
+    "family": "electrical",
+    "brands": [
+      "Ocram"
+    ],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/ocram-armature-1558613986.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Ocram doğrultucu armatür",
+          "en": "Ocram rectifier assembly",
+          "de": "Ocram-Gleichrichterbaugruppe"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "titresim-damperi-lokomotif",
+    "slug": {
+      "tr": "titresim-damperi-lokomotif",
+      "en": "rail-vibration-damper",
+      "de": "lok-schwingungsdaempfer"
+    },
+    "title": {
+      "tr": "Titreşim damperi",
+      "en": "Vibration damper",
+      "de": "Schwingungsdämpfer"
+    },
+    "category": "rail",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/coupling-for-locomotive-1558958201.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Titreşim damperi",
+          "en": "Vibration damper",
+          "de": "Schwingungsdämpfer"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "kaplin-sustasi-lokomotif",
+    "slug": {
+      "tr": "kaplin-sustasi-lokomotif",
+      "en": "rail-coupling-spring",
+      "de": "lok-kupplungsfeder"
+    },
+    "title": {
+      "tr": "Kaplin sustası",
+      "en": "Coupling spring",
+      "de": "Kupplungsfeder"
+    },
+    "category": "rail",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/coupling-part-1558540335.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Kaplin sustası",
+          "en": "Coupling spring",
+          "de": "Kupplungsfeder"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "membran-diyafram-lokomotif",
+    "slug": {
+      "tr": "membran-diyafram-lokomotif",
+      "en": "rail-diaphragm",
+      "de": "lok-membran"
+    },
+    "title": {
+      "tr": "Membran (diyafram)",
+      "en": "Diaphragm",
+      "de": "Membran"
+    },
+    "category": "rail",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/membran-diaphragm-1558610201.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Membran (diyafram)",
+          "en": "Diaphragm",
+          "de": "Membran"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "aku-takviye-cihazi-lokomotif",
+    "slug": {
+      "tr": "aku-takviye-cihazi-lokomotif",
+      "en": "rail-battery-jump-starter",
+      "de": "lok-batterie-starthilfegeraet"
+    },
+    "title": {
+      "tr": "Akü takviye cihazı",
+      "en": "Battery jump starter",
+      "de": "Batterie-Starthilfegerät"
+    },
+    "category": "rail",
+    "family": "electrical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/jump-starter-1558958207.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Akü takviye cihazı",
+          "en": "Battery jump starter",
+          "de": "Batterie-Starthilfegerät"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "deray-papucu-lokomotif",
+    "slug": {
+      "tr": "deray-papucu-lokomotif",
+      "en": "rail-derailment-shoe",
+      "de": "lok-entgleisungsschuh"
+    },
+    "title": {
+      "tr": "Deray pabucu",
+      "en": "Derailment shoe",
+      "de": "Entgleisungsschuh"
+    },
+    "category": "rail",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/railroad-derailers-1558541568.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Deray pabucu",
+          "en": "Derailment shoe",
+          "de": "Entgleisungsschuh"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "emme-supabi-otomotiv",
+    "slug": {
+      "tr": "emme-supabi-otomotiv",
+      "en": "automotive-intake-valve",
+      "de": "fahrzeug-einlassventil"
+    },
+    "title": {
+      "tr": "Emme supabı",
+      "en": "Intake valve",
+      "de": "Einlassventil"
+    },
+    "category": "automotive",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/inlet-intake-valve-1558598845.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Emme supabı",
+          "en": "Intake valve",
+          "de": "Einlassventil"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "egzoz-supabi-otomotiv",
+    "slug": {
+      "tr": "egzoz-supabi-otomotiv",
+      "en": "automotive-exhaust-valve",
+      "de": "fahrzeug-auslassventil"
+    },
+    "title": {
+      "tr": "Egzoz supabı",
+      "en": "Exhaust valve",
+      "de": "Auslassventil"
+    },
+    "category": "automotive",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/exhaust-valve-1558597246.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Egzoz supabı",
+          "en": "Exhaust valve",
+          "de": "Auslassventil"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "kilavuz-gayd-otomotiv",
+    "slug": {
+      "tr": "kilavuz-gayd-otomotiv",
+      "en": "automotive-valve-guide",
+      "de": "fahrzeug-ventilfuehrung"
+    },
+    "title": {
+      "tr": "Supap kılavuzu",
+      "en": "Valve guide",
+      "de": "Ventilführung"
+    },
+    "category": "automotive",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/valve-guide-1558598882.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Supap kılavuzu",
+          "en": "Valve guide",
+          "de": "Ventilführung"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "emme-supap-yuvasi-otomotiv",
+    "slug": {
+      "tr": "emme-supap-yuvasi-otomotiv",
+      "en": "automotive-intake-valve-seat",
+      "de": "fahrzeug-einlassventilsitz"
+    },
+    "title": {
+      "tr": "Emme supabı yuvası",
+      "en": "Intake valve seat",
+      "de": "Einlassventilsitz"
+    },
+    "category": "automotive",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/inlet-intake-valve-seat-1558598943.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Emme supabı yuvası",
+          "en": "Intake valve seat",
+          "de": "Einlassventilsitz"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "egzoz-supap-yuvasi-otomotiv",
+    "slug": {
+      "tr": "egzoz-supap-yuvasi-otomotiv",
+      "en": "automotive-exhaust-valve-seat",
+      "de": "fahrzeug-auslassventilsitz"
+    },
+    "title": {
+      "tr": "Egzoz supabı yuvası",
+      "en": "Exhaust valve seat",
+      "de": "Auslassventilsitz"
+    },
+    "category": "automotive",
+    "family": "valvetrain",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/exhaust-valve-seat-1558598925.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Egzoz supabı yuvası",
+          "en": "Exhaust valve seat",
+          "de": "Auslassventilsitz"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-basligi-otomotiv",
+    "slug": {
+      "tr": "silindir-basligi-otomotiv",
+      "en": "automotive-cylinder-head",
+      "de": "fahrzeug-zylinderkopf"
+    },
+    "title": {
+      "tr": "Silindir başlığı",
+      "en": "Cylinder head",
+      "de": "Zylinderkopf"
+    },
+    "category": "automotive",
+    "family": "engine",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/cylinder-head-1558686973.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir başlığı",
+          "en": "Cylinder head",
+          "de": "Zylinderkopf"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "silindir-gomlegi-otomotiv",
+    "slug": {
+      "tr": "silindir-gomlegi-otomotiv",
+      "en": "automotive-cylinder-liner",
+      "de": "fahrzeug-zylinderlaufbuchse"
+    },
+    "title": {
+      "tr": "Silindir gömleği",
+      "en": "Cylinder liner",
+      "de": "Zylinderlaufbuchse"
+    },
+    "category": "automotive",
+    "family": "engine",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/cylinder-liner-1558686976.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Silindir gömleği",
+          "en": "Cylinder liner",
+          "de": "Zylinderlaufbuchse"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "piston-otomotiv",
+    "slug": {
+      "tr": "piston-otomotiv",
+      "en": "automotive-piston",
+      "de": "fahrzeug-kolben"
+    },
+    "title": {
+      "tr": "Piston",
+      "en": "Piston",
+      "de": "Kolben"
+    },
+    "category": "automotive",
+    "family": "engine",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/piston-1558689603.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Piston",
+          "en": "Piston",
+          "de": "Kolben"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": true
+  },
+  {
+    "id": "segman-otomotiv",
+    "slug": {
+      "tr": "segman-otomotiv",
+      "en": "automotive-piston-ring",
+      "de": "fahrzeug-kolbenring"
+    },
+    "title": {
+      "tr": "Piston segmanı",
+      "en": "Piston ring",
+      "de": "Kolbenring"
+    },
+    "category": "automotive",
+    "family": "engine",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/piston-ring-1558689605.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Piston segmanı",
+          "en": "Piston ring",
+          "de": "Kolbenring"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "fren-balatasi-otomotiv",
+    "slug": {
+      "tr": "fren-balatasi-otomotiv",
+      "en": "automotive-brake-lining",
+      "de": "fahrzeug-bremsbelag"
+    },
+    "title": {
+      "tr": "Fren balatası",
+      "en": "Brake lining",
+      "de": "Bremsbelag"
+    },
+    "category": "automotive",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/brake-pads-1558686968.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Fren balatası",
+          "en": "Brake lining",
+          "de": "Bremsbelag"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "conta-otomotiv",
+    "slug": {
+      "tr": "conta-otomotiv",
+      "en": "automotive-gasket",
+      "de": "fahrzeug-dichtung"
+    },
+    "title": {
+      "tr": "Conta",
+      "en": "Gasket",
+      "de": "Dichtung"
+    },
+    "category": "automotive",
+    "family": "sealing",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/gasket-1558686980.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Conta",
+          "en": "Gasket",
+          "de": "Dichtung"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "kece-otomotiv",
+    "slug": {
+      "tr": "kece-otomotiv",
+      "en": "automotive-oil-seal",
+      "de": "fahrzeug-wellendichtring"
+    },
+    "title": {
+      "tr": "Sızdırmazlık keçesi",
+      "en": "O-ring seal",
+      "de": "O-Ring-Dichtung"
+    },
+    "category": "automotive",
+    "family": "sealing",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/o-ring-seal-1558686990.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Sızdırmazlık keçesi",
+          "en": "O-ring seal",
+          "de": "O-Ring-Dichtung"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "enjektor-memesi-otomotiv",
+    "slug": {
+      "tr": "enjektor-memesi-otomotiv",
+      "en": "automotive-injector-nozzle",
+      "de": "fahrzeug-einspritzduese"
+    },
+    "title": {
+      "tr": "Enjektör memesi",
+      "en": "Injector nozzle",
+      "de": "Einspritzdüse"
+    },
+    "category": "automotive",
+    "family": "fuel",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/nozzle-1558686988.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Enjektör memesi",
+          "en": "Injector nozzle",
+          "de": "Einspritzdüse"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "buji-otomotiv",
+    "slug": {
+      "tr": "buji-otomotiv",
+      "en": "automotive-spark-plug",
+      "de": "fahrzeug-zuendkerze"
+    },
+    "title": {
+      "tr": "Buji",
+      "en": "Spark plug",
+      "de": "Zündkerze"
+    },
+    "category": "automotive",
+    "family": "electrical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/spark-plug-1558686991.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Buji",
+          "en": "Spark plug",
+          "de": "Zündkerze"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "enjektor-otomotiv",
+    "slug": {
+      "tr": "enjektor-otomotiv",
+      "en": "automotive-injector",
+      "de": "fahrzeug-einspritzventil"
+    },
+    "title": {
+      "tr": "Enjektör",
+      "en": "Injector",
+      "de": "Einspritzventil"
+    },
+    "category": "automotive",
+    "family": "fuel",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/injector-1558686986.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Enjektör",
+          "en": "Injector",
+          "de": "Einspritzventil"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "yag-filtresi-otomotiv",
+    "slug": {
+      "tr": "yag-filtresi-otomotiv",
+      "en": "automotive-oil-filter",
+      "de": "fahrzeug-oelfilter"
+    },
+    "title": {
+      "tr": "Yağ filtresi",
+      "en": "Oil filter",
+      "de": "Ölfilter"
+    },
+    "category": "automotive",
+    "family": "filtration",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/oil-filter-1558442597.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Yağ filtresi",
+          "en": "Oil filter",
+          "de": "Ölfilter"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "yakit-filtresi-otomotiv",
+    "slug": {
+      "tr": "yakit-filtresi-otomotiv",
+      "en": "automotive-fuel-filter",
+      "de": "fahrzeug-kraftstofffilter"
+    },
+    "title": {
+      "tr": "Yakıt filtresi",
+      "en": "Fuel filter",
+      "de": "Kraftstofffilter"
+    },
+    "category": "automotive",
+    "family": "filtration",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/fuel-filter-1558442398.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Yakıt filtresi",
+          "en": "Fuel filter",
+          "de": "Kraftstofffilter"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "hava-filtresi-otomotiv",
+    "slug": {
+      "tr": "hava-filtresi-otomotiv",
+      "en": "automotive-air-filter",
+      "de": "fahrzeug-luftfilter"
+    },
+    "title": {
+      "tr": "Hava filtresi",
+      "en": "Air filter",
+      "de": "Luftfilter"
+    },
+    "category": "automotive",
+    "family": "filtration",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/air-filter-1558443315.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Hava filtresi",
+          "en": "Air filter",
+          "de": "Luftfilter"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "aku-otomotiv",
+    "slug": {
+      "tr": "aku-otomotiv",
+      "en": "automotive-battery",
+      "de": "fahrzeug-batterie"
+    },
+    "title": {
+      "tr": "Akü",
+      "en": "Battery",
+      "de": "Batterie"
+    },
+    "category": "automotive",
+    "family": "electrical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/battery-1558686964.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Akü",
+          "en": "Battery",
+          "de": "Batterie"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "lastik-otomotiv",
+    "slug": {
+      "tr": "lastik-otomotiv",
+      "en": "automotive-tyre",
+      "de": "fahrzeug-reifen"
+    },
+    "title": {
+      "tr": "Lastik",
+      "en": "Tyre",
+      "de": "Reifen"
+    },
+    "category": "automotive",
+    "family": "mechanical",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/tire-1558686994.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Lastik",
+          "en": "Tyre",
+          "de": "Reifen"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "sacli-klingrit",
+    "slug": {
+      "tr": "sacli-klingrit",
+      "en": "metal-reinforced-gasket-sheet",
+      "de": "metallverstaerkte-dichtungsplatte"
+    },
+    "title": {
+      "tr": "Sac takviyeli klingrit",
+      "en": "Metal-reinforced gasket sheet",
+      "de": "Metallverstärkte Dichtungsplatte"
+    },
+    "category": "gaskets",
+    "family": "sheet",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/paper-steel-reinforced-material-1558524801.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Sac takviyeli klingrit",
+          "en": "Metal-reinforced gasket sheet",
+          "de": "Metallverstärkte Dichtungsplatte"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "nbr-kapli-celik",
+    "slug": {
+      "tr": "nbr-kapli-celik",
+      "en": "nbr-coated-steel",
+      "de": "nbr-beschichteter-stahl"
+    },
+    "title": {
+      "tr": "NBR kaplı çelik",
+      "en": "NBR-coated steel",
+      "de": "NBR-beschichteter Stahl"
+    },
+    "category": "gaskets",
+    "family": "coated",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/nbr-steel-coat-1558524875.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "NBR kaplı çelik",
+          "en": "NBR-coated steel",
+          "de": "NBR-beschichteter Stahl"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": true
+  },
+  {
+    "id": "nbr-kapli-yumusak-malzeme",
+    "slug": {
+      "tr": "nbr-kapli-yumusak-malzeme",
+      "en": "nbr-coated-soft-material",
+      "de": "nbr-beschichteter-weichstoff"
+    },
+    "title": {
+      "tr": "NBR kaplı yumuşak malzeme",
+      "en": "NBR-coated soft material",
+      "de": "NBR-beschichteter Weichstoff"
+    },
+    "category": "gaskets",
+    "family": "coated",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/nbr-foam-coat-1558524921.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "NBR kaplı yumuşak malzeme",
+          "en": "NBR-coated soft material",
+          "de": "NBR-beschichteter Weichstoff"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "mantar-malzeme-levha",
+    "slug": {
+      "tr": "mantar-malzeme-levha",
+      "en": "cork-sheet",
+      "de": "korkplatte"
+    },
+    "title": {
+      "tr": "Mantar levha",
+      "en": "Cork sheet",
+      "de": "Korkplatte"
+    },
+    "category": "gaskets",
+    "family": "sheet",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/cork-material-sheet-1558525061.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Mantar levha",
+          "en": "Cork sheet",
+          "de": "Korkplatte"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "mantar-malzeme-rulo",
+    "slug": {
+      "tr": "mantar-malzeme-rulo",
+      "en": "cork-roll",
+      "de": "korkrolle"
+    },
+    "title": {
+      "tr": "Mantar rulo",
+      "en": "Cork roll",
+      "de": "Korkrolle"
+    },
+    "category": "gaskets",
+    "family": "coil",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/cork-material-roll-1558524998.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Mantar rulo",
+          "en": "Cork roll",
+          "de": "Korkrolle"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "altin-renk-paslanmaz-celik-levha",
+    "slug": {
+      "tr": "altin-renk-paslanmaz-celik-levha",
+      "en": "gold-coloured-stainless-steel-sheet",
+      "de": "goldfarbenes-edelstahlblech"
+    },
+    "title": {
+      "tr": "Altın renkli paslanmaz çelik levha",
+      "en": "Gold-coloured stainless steel sheet",
+      "de": "Goldfarbenes Edelstahlblech"
+    },
+    "category": "gaskets",
+    "family": "sheet",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/stainless-steel-gold-color-sheet-1558525520.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Altın renkli paslanmaz çelik levha",
+          "en": "Gold-coloured stainless steel sheet",
+          "de": "Goldfarbenes Edelstahlblech"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "altin-renk-paslanmaz-celik-rulo",
+    "slug": {
+      "tr": "altin-renk-paslanmaz-celik-rulo",
+      "en": "gold-coloured-stainless-steel-coil",
+      "de": "goldfarbenes-edelstahlband"
+    },
+    "title": {
+      "tr": "Altın renkli paslanmaz çelik rulo",
+      "en": "Gold-coloured stainless steel coil",
+      "de": "Goldfarbenes Edelstahlband"
+    },
+    "category": "gaskets",
+    "family": "coil",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/stainless-steel-gold-color-roll-1558525517.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Altın renkli paslanmaz çelik rulo",
+          "en": "Gold-coloured stainless steel coil",
+          "de": "Goldfarbenes Edelstahlband"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "gumus-renk-paslanmaz-celik-levha",
+    "slug": {
+      "tr": "gumus-renk-paslanmaz-celik-levha",
+      "en": "silver-coloured-stainless-steel-sheet",
+      "de": "silberfarbenes-edelstahlblech"
+    },
+    "title": {
+      "tr": "Gümüş renkli paslanmaz çelik levha",
+      "en": "Silver-coloured stainless steel sheet",
+      "de": "Silberfarbenes Edelstahlblech"
+    },
+    "category": "gaskets",
+    "family": "sheet",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/stainless-steel-silver-color-sheet-1558525525.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Gümüş renkli paslanmaz çelik levha",
+          "en": "Silver-coloured stainless steel sheet",
+          "de": "Silberfarbenes Edelstahlblech"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  },
+  {
+    "id": "gumus-renk-paslanmaz-celik-rulo",
+    "slug": {
+      "tr": "gumus-renk-paslanmaz-celik-rulo",
+      "en": "silver-coloured-stainless-steel-coil",
+      "de": "silberfarbenes-edelstahlband"
+    },
+    "title": {
+      "tr": "Gümüş renkli paslanmaz çelik rulo",
+      "en": "Silver-coloured stainless steel coil",
+      "de": "Silberfarbenes Edelstahlband"
+    },
+    "category": "gaskets",
+    "family": "coil",
+    "brands": [],
+    "models": [],
+    "partNumbers": [],
+    "oemReferences": [],
+    "description": null,
+    "attributes": [],
+    "images": [
+      {
+        "src": "/media/catalog/stainless-steel-silver-color-roll-1558525522.webp",
+        "width": 500,
+        "height": 500,
+        "alt": {
+          "tr": "Gümüş renkli paslanmaz çelik rulo",
+          "en": "Silver-coloured stainless steel coil",
+          "de": "Silberfarbenes Edelstahlband"
+        }
+      }
+    ],
+    "documents": [],
+    "status": "review",
+    "featured": false
+  }
+]

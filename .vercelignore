@@ -1,0 +1,11 @@
+.git/
+.github/
+docs/
+migration/
+scripts/
+tests/
+test-results/
+node_modules/
+.next/
+.env*
+.vercel/
